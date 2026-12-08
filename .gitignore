@@ -1,0 +1,20 @@
+# Node dependencies
+**/node_modules/
+
+# Environment variables and secrets
+**/.env
+**/.env.*
+
+# Allow example environment files
+!.env.example
+
+# .NET generated files
+**/bin/
+
+**/obj/
+backend/.vs/
+
+# Build output
+**/dist/
+# Local Netlify folder
+.netlify
